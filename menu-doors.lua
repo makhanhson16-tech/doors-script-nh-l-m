@@ -1,0 +1,1 @@
+print("DOORS SCRIPT LOADED OK")
